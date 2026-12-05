@@ -27,7 +27,7 @@
 - コードの内容を言い換えるだけのコメントは書かない。
 
 ## Git
-- Author / Committer は `InfiniteNanobot <22223601-InfiniteNanobot@users.noreply.gitlab.com>` とする。
+- Author / Committer は `InfiniteNanobot <175612125+InfiniteNanobot@users.noreply.github.com>` とする。
 
 ## ドキュメント
 - ドキュメント（`AGENTS.md`、`README.md` など）は英語で書く。

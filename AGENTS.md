@@ -27,7 +27,7 @@ Every agent must follow this policy in every change.
 - Do not write comments that merely restate what the code does.
 
 ## Git
-- Author / Committer is `InfiniteNanobot <22223601-InfiniteNanobot@users.noreply.gitlab.com>`.
+- Author / Committer is `InfiniteNanobot <175612125+InfiniteNanobot@users.noreply.github.com>`.
 
 ## Documentation
 - Write documents (`AGENTS.md`, `README.md`, ...) in English.
